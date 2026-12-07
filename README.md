@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-- 🔭 I’m a software engineer, ai engineer and open-source enthusiast
+- 🔭 I’m a Full Stack Software engineer, AI engineer and open-source enthusiast
 - 🌱 I have over 8 years of professional experience in mobile applications development and web development,typescript, Node.js, full stack, next.js, node.js, php, c++, MatLab, python fastapi,Agentic AI,Llama Index, LangChain, docker, kubernetes and ai.
 - 🌱 Experience in working with LLM's, LLama Index, LangChain and LLM deployments. Not Only I can develop traditional Full Stack Projects but I can also develop AI powered projects.
 - 👯 OpenSource contributor 
