@@ -72,7 +72,7 @@ Here are some of the languages, frameworks and tools I work with. Python, TypeSc
 
 ### 💻 Programming languages
 
-[![Programming languages](https://skillicons.dev/icons?i=python,ts,js,cpp,java,kotlin,swift,dart,php,go,r&perline=11&theme=dark)](https://skillicons.dev)
+[![Programming languages](https://skillicons.dev/icons?i=python,ts,js,kotlin,java,c,cpp,swift,dart,php,go,matlab,r,ruby&perline=7&theme=dark)](https://skillicons.dev)
 
 ### 🧠 Generative AI, LLMs & Agentic Systems
 
