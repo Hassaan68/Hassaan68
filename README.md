@@ -2,6 +2,10 @@
 <div align="center">
   <img src="./assets/ai-banner.gif" alt="Muhammad Hassaan — Senior Full Stack &amp; AI Engineer" width="100%" />
 
+  <p>
+    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=23&amp;pause=1800&amp;duration=3000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=1050&amp;height=60&amp;lines=Senior+Full+Stack+%26+AI+Engineer%3BBuilding+LLM+applications+for+real-world+users%3BDesigning+agentic+AI+systems+and+workflows%3BShipping+production+AI+with+Python%2C+FastAPI+and+TypeScript%3BArchitecting+RAG%2C+tool+calling+and+structured+outputs%3BBuilding+multi-agent+systems+and+AI+Canvas+platforms%3BDeveloping+secure%2C+scalable+cloud-native+applications%3BWorking+across+React%2C+Next.js+and+modern+backend+systems%3BFine-tuning+LLaMA+and+LLaVA+for+multimodal+use+cases%3BEngineering+wearable+sensor+and+BLE+data+pipelines%3BOptimising+on-device+AI+and+native+mobile+performance%3BContributing+to+products+used+by+millions+of+users%3BBuilding+secure+systems+with+Keycloak+and+OpenFGA%3BDeploying+with+Docker%2C+Kubernetes+and+CI%2FCD%3BOpen-source+developer%2C+problem+solver+and+lifelong+learner" alt="Animated introduction highlighting my AI, full-stack, cloud and mobile engineering experience" /></a>
+  </p>
+
   <h1>Senior Full Stack &amp; AI Engineer</h1>
   <p><strong>Agentic AI • Generative AI • Full-Stack Engineering • Cloud-Native Systems • Mobile &amp; Edge AI</strong></p>
   <p>I build AI-powered applications, web services and mobile apps.</p>
