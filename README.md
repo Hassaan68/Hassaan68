@@ -258,6 +258,7 @@ Here are a few commercial products I have worked on with my teams over the years
 
 | Product | Link |
 | :--- | :--- |
+| **Intellithing — AI Canvas** | [Website](https://intellithing.tech/) |
 | **Prevayl** | [App Store](https://apps.apple.com/es/app/prevayl/id1523840020) |
 | **Link File Share** | [App Store](https://apps.apple.com/us/app/link-file-share-send-via-link/id1493491042) |
 | **Ceen Auto** | [App Store](https://apps.apple.com/gb/app/ceen-auto/id6444284189) |
