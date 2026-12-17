@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" role="img" aria-label="Contribution chart awaiting its first update">
+  <rect width="1000" height="150" rx="16" fill="#101b2c"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="32" y="45" font-size="23" font-weight="700" fill="#f1f5f9">GitHub contribution activity</text>
+    <text x="32" y="79" font-size="16" fill="#5eead4">Awaiting the first GitHub Actions update.</text>
+    <text x="32" y="111" font-size="13" fill="#a5b4c8">Select Actions → Update contribution activity → Run workflow, or view the live GitHub profile.</text>
+  </g>
+</svg>
