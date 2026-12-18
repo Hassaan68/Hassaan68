@@ -60,10 +60,14 @@ One of my favourite parts of software engineering is debugging. I like figuring 
 | Project | What it does |
 |---|---|
 | [VisionPilot – Physical AI](https://github.com/Hassaan68/visionpilot-physical-ai) | An agentic AI research platform for autonomous multi-camera imaging and closed-loop image quality optimisation, built with LangGraph, MCP, OpenCV, FastAPI, Next.js and native Android CameraX. Includes reproducible simulation benchmarks and automated end-to-end testing. |
+| [OpenAI Search Agent](https://github.com/Hassaan68/openai-search-agent) | A lightweight web-search agent using Python, LangChain, OpenAI, DuckDuckGo and Streamlit, with support for alternative LLM providers and deployment on Render. |
 | [react-native-agent-guard](https://github.com/Hassaan68/react-native-agent-guard) | A library I built for runtime validation and guardrails in React Native agentic workflows. |
 | [30-Days-of-react-native](https://github.com/Hassaan68/30-Days-of-react-native) | A collection of React Native tutorials and examples for developers learning the framework. |
 | [30 Days of Agentic AI](https://github.com/Hassaan68/30Days-of-agentic-ai) | A practical 30-day learning resource covering AI agents, tool calling, MCP, human-in-the-loop workflows, agent evaluation, audit trails and production reliability. |
 | [React Native & Expo Toolkit](https://github.com/Hassaan68/rn-expo-toolkit) | A developer toolkit for Google Antigravity, focused on React Native and Expo build debugging, performance profiling and security auditing. |
+| [eZyPasswordManager](https://github.com/Hassaan68/eZyPasswordManager) | A native Android password management application for organising and managing credentials. |
+| [eZyAudioRecorder](https://github.com/Hassaan68/eZyAudioRecorder) | An Android audio recording application from my earlier mobile development work. |
+| [Android Transparent Wallpaper](https://github.com/Hassaan68/android-transparent-wallpaper) | An Android application demonstrating transparent wallpaper functionality. |
 
 My latest project, VisionPilot, brings together the areas I've worked in over the years: AI agents, image processing and mobile development. It uses a closed-loop process to capture an image, evaluate its quality and decide what to adjust for the next capture. The simulation and CI checks pass; real-device validation is the next step.
 
