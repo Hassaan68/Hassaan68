@@ -46,7 +46,7 @@ One of my favourite parts of software engineering is debugging. I like figuring 
   <img src="./assets/agent-execution.gif" alt="Animated illustration of agent retrieval, tool execution, validation and feedback" width="100%" />
 </div>
 
-## 🏗️ A bit about my professional experience
+## A bit about my professional experience
 
 | Where I've worked | What I worked on |
 | :--- | :--- |
@@ -56,7 +56,7 @@ One of my favourite parts of software engineering is debugging. I like figuring 
 | **Whizpool** · Mobile Applications Developer | I developed commercial Android and mobile apps, including the eZy Watermark suite. For photo processing I worked with C++ and OpenCV through the Android NDK, and for video processing I used FFmpeg. |
 | **Globia Technologies** · Android Intern | This is where I started my professional career, working on photo and video editing features such as compression, resizing and media processing. |
 
-## 🚀 My open-source projects
+## My open-source projects
 
 | Project | What it does |
 |---|---|
