@@ -59,10 +59,12 @@ One of my favourite parts of software engineering is debugging. I like figuring 
 ## 🚀 My open-source projects
 
 | Project | What it does |
-| :--- | :--- |
-| [**react-native-agent-guard**](https://github.com/Hassaan68/react-native-agent-guard) | A library I built for runtime validation and guardrails in React Native agentic workflows. |
-| [**30-Days-of-react-native**](https://github.com/Hassaan68/30-Days-of-react-native) | A collection of React Native tutorials and examples for developers learning the framework. |
-| [**30-Days-of-Agentic-AI**](https://github.com/Hassaan68/30-days-of-agentic-ai) | My learning project covering AI agents, agentic AI and practical workflow engineering. |
+|---|---|
+| [VisionPilot – Physical AI](https://github.com/Hassaan68/visionpilot-physical-ai) | An agentic AI research platform for autonomous multi-camera imaging and closed-loop image quality optimisation, built with LangGraph, MCP, OpenCV, FastAPI, Next.js and native Android CameraX. Includes reproducible simulation benchmarks and automated end-to-end testing. |
+| [react-native-agent-guard](https://github.com/Hassaan68/react-native-agent-guard) | A library I built for runtime validation and guardrails in React Native agentic workflows. |
+| [30-Days-of-react-native](https://github.com/Hassaan68/30-Days-of-react-native) | A collection of React Native tutorials and examples for developers learning the framework. |
+| [30 Days of Agentic AI](https://github.com/Hassaan68/30Days-of-agentic-ai) | A practical 30-day learning resource covering AI agents, tool calling, MCP, human-in-the-loop workflows, agent evaluation, audit trails and production reliability. |
+| [React Native & Expo Toolkit](https://github.com/Hassaan68/rn-expo-toolkit) | A developer toolkit for Google Antigravity, focused on React Native and Expo build debugging, performance profiling and security auditing. |
 
 You can find more of my work in [my other repositories](https://github.com/Hassaan68?tab=repositories).
 
