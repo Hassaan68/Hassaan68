@@ -9,6 +9,7 @@
   <h1>Senior Full Stack &amp; AI Engineer</h1>
   <p><strong>Agentic AI • Generative AI • Full-Stack Engineering • Cloud-Native Systems • Mobile &amp; Edge AI</strong></p>
   <p>I build AI-powered applications, web services and mobile apps.</p>
+  <p>I carry out applied AI research and turn research ideas into measurable, working software systems.</p>
 
   <p>
     <a href="https://www.linkedin.com/in/muhammad-hassaan-a79527154/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
@@ -25,6 +26,7 @@
 
   <p>
     <a href="#about-me">About me</a> ·
+    <a href="#research-and-applied-engineering">Research</a> ·
     <a href="#open-source-projects">Open source</a> ·
     <a href="#professional-experience">Experience</a> ·
     <a href="#technical-skills">Technical skills</a> ·
@@ -40,7 +42,7 @@
 
 I'm a **Senior Full Stack & AI Engineer** based in the UK. I've been working in software development for over eight years. I started out as an Android developer, spent several years building mobile apps, and gradually moved into full-stack development and AI. I also completed my MSc in Applied Artificial Intelligence and Data Analytics at the University of Bradford.
 
-These days, most of my work involves building AI agents, integrating LLMs with existing applications and developing workflows that can use tools, retrieve data and handle multi-step tasks. I work on both the frontend and backend, as well as the infrastructure needed to run these applications in production.
+These days, most of my work involves building AI agents, integrating LLMs with existing applications and developing workflows that can use tools, retrieve data and handle multi-step tasks. I work on both the frontend and backend, as well as the infrastructure needed to run these applications in production. Applied research and experimentation are part of my current engineering work, not just something I studied at university. I investigate new approaches, evaluate how they behave in practice and use the findings to build and improve software.
 
 - **AI engineering:** I work with agentic AI, RAG, LangGraph, LangChain, LlamaIndex, tool calling, model fine-tuning and evaluation.
 - **Full-stack development:** For web development, I mainly use Python, FastAPI, Django, TypeScript, React, Next.js and Node.js.
@@ -54,6 +56,50 @@ One of my favourite parts of software engineering is debugging. I like figuring 
 <div align="center">
   <img src="./assets/agent-execution.gif" alt="Animated illustration of agent retrieval, tool execution, validation and feedback" width="100%" />
 </div>
+
+## Research and applied engineering
+
+My research experience spans academic and industrial projects, from integrating biometric sensors during my undergraduate degree to investigating multimodal foundation models, physiological signals and agentic AI in industry. Research and experimentation are a continuous part of my work. What I particularly enjoy is taking a research question, building a prototype, evaluating it against the available evidence and turning the findings into a system that other people can use.
+
+### Research and development at Intellithing (current role)
+
+As a Senior Full Stack & AI Engineer, I continue to carry out applied research in generative and agentic AI alongside the development of our enterprise AI Canvas platform. My research and engineering work includes:
+
+- Investigating how LLMs and agents can handle multi-step workflows, tool calling, retrieval and structured outputs reliably.
+- Exploring different approaches to agent orchestration, graph execution, multimodal processing and retrieval-augmented generation, then implementing and evaluating them in working prototypes and reusable platform components.
+- Evaluating agent behaviour and investigating failure cases, including unreliable tool execution, inconsistent model outputs and workflow errors. I use the findings to improve validation, guardrails and system reliability.
+- Taking promising approaches from proof of concept into full-stack applications and cloud-native deployments. This means considering usability, maintainability, access control, testing and production operation as well as model performance.
+
+This is the type of research-led engineering I want to continue: defining a problem, reviewing potential methods, running experiments, critically examining results and making the successful approaches available through working software.
+
+### Previous industry research at Prevayl (2022–2024)
+
+At Prevayl, I contributed to research and development involving foundation models, wearable physiological sensors and multimodal healthcare AI. My work combined software engineering with the experimental use of machine learning:
+
+- Fine-tuned and evaluated LLaMA and LLaVA models, including experiments involving ECG waveform images and associated physiological data.
+- Worked with physiological signal acquisition, preprocessing and data pipelines, including high-frequency Bluetooth Low Energy sensor streams and synchronisation.
+- Used Python, PyTorch, LLaMA Factory, AWS SageMaker, AWS Bedrock and MLflow for model experiments, evaluation and tracking, with attention to the quality of the datasets, model outputs and failure modes.
+
+**Mobile application development.** Alongside the AI research, I contributed to the commercial [Prevayl mobile app](https://apps.apple.com/es/app/prevayl/id1523840020) as a Senior Mobile Developer. I developed and maintained features in React Native and TypeScript, worked on native Android modules in Kotlin, and refactored the Bluetooth Low Energy acquisition layer to improve the handling of high-frequency wearable sensor streams, device synchronisation and memory performance. I also worked on the mobile data layer using GraphQL and urql, backend API integrations, debugging and production reliability. This gave me experience of translating physiological sensor research and data-driven features into a mobile product used by real users.
+
+**Continuation of the research direction — Sarvas Health and UK Biobank.** The multimodal health AI research vision from Prevayl has continued at Sarvas Health Ltd. The public UK Biobank listing, [Multimodal foundation AI model for understanding the human body](https://www.ukbiobank.ac.uk/projects/multimodal-foundation-ai-model-for-understanding-the-human-body/) (project ID **240649**, led by Sarvas Health Ltd), explicitly connects the project to Prevayl's original research vision. The subsequent three-year project, which began in December 2025 after my time at Prevayl, aims to develop a foundation model for health-related applications by integrating clinical text, imaging, video and physiological measurements, including ECG and inertial sensor data. Its planned research stages cover data acquisition, multimodal representation alignment, model training and validation, including investigation of hallucination risk.
+
+My contribution was during my employment at Prevayl; the Sarvas Health project is the later continuation of that research direction.
+
+### Academic research and research projects
+
+| Project | Research and engineering contribution |
+| :--- | :--- |
+| **MSc Applied Artificial Intelligence and Data Analytics — University of Bradford (2021–2022)** | My postgraduate research included a proof-of-concept mobile chatbot for HIV/AIDS healthcare support. I explored applied machine learning in a healthcare context, including baseline comparisons, model evaluation and statistical analysis. The work involved taking an AI research problem and implementing it as a functioning mobile application. |
+| **BS Computer Science — Final-year research project (2017)** | Designed and developed a Criminal Identification and Management System integrating a SecuGen optical fingerprint scanner with a native Android application. I worked with the SecuGen Android SDK to acquire fingerprint data and connected the mobile application to .NET web services and a database for storing and retrieving identification records. The project combined biometric sensing, device integration, software engineering and a practical identification workflow. |
+
+### Independent applied research
+
+I also carry out research-oriented projects outside my commercial work. My latest example is [VisionPilot — Physical AI](https://github.com/Hassaan68/visionpilot-physical-ai), where I'm investigating how AI agents can control imaging devices in a capture, evaluate and adjust feedback loop. I've compared standard capture, deterministic control and a LangGraph agent with a mock planner across five simulated scenarios per approach. In one simulated multi-camera run, mean relative colour difference (ΔE00) decreased from 27.74 to 4.19. The simulation and automated verification are working, with real-device validation as the next step.
+
+**Current research interests:** physical AI, multimodal foundation models, computer vision, agent evaluation and reliability, on-device AI, physiological signal processing, healthcare AI and numerical optimisation.
+
+I'm interested in contributing to collaborative research projects where my experience in software engineering, AI experimentation, quantitative evaluation and building reproducible systems can help translate research into practical applications. I enjoy working across disciplines and bringing research prototypes closer to something that can be tested, maintained and used in the real world.
 
 ## Open-source projects
 
@@ -78,7 +124,7 @@ You can find more of my work in [my other repositories](https://github.com/Hassa
 | Where I've worked | What I worked on |
 | :--- | :--- |
 | **Intellithing** · Senior Full Stack & AI Engineer | I work on a no-code AI Canvas where users can build and run their own AI workflows. My work includes agent orchestration, graph execution, tool calling, RAG, structured outputs, APIs, frontend development, access control and Kubernetes deployments. |
-| **Prevayl** · Senior Full Stack & AI Engineer / Senior Mobile Developer | I worked on fine-tuning and evaluating LLaMA and LLaVA models, including experiments with ECG waveform images and physiological data. I used MLflow for evaluation and also worked on cloud APIs, multi-device BLE data acquisition and synchronisation in the mobile app. |
+| **Prevayl** · Senior Full Stack & AI Engineer / Senior Mobile Developer | I worked on fine-tuning and evaluating LLaMA and LLaVA models, including experiments with ECG waveform images and physiological data. I used MLflow for evaluation and also worked on cloud APIs. As a Senior Mobile Developer, I contributed to the [Prevayl mobile app](https://apps.apple.com/es/app/prevayl/id1523840020) using React Native, TypeScript and native Kotlin, including multi-device BLE data acquisition, sensor synchronisation, memory and performance improvements, cached GraphQL data layers with urql, API integration and production debugging. My experimental work was part of Prevayl's broader multimodal health AI research direction, subsequently continued at Sarvas Health through [UK Biobank project 240649](https://www.ukbiobank.ac.uk/projects/multimodal-foundation-ai-model-for-understanding-the-human-body/). |
 | **Fastino Labs** · Senior Mobile Developer (contract) | I integrated on-device AI models into an Android application using native C++, Android NDK and CMake, and worked on inference performance, memory usage and binary hardening. |
 | **Whizpool** · Mobile Applications Developer | I developed commercial Android and mobile apps, including the eZy Watermark suite. For photo processing I worked with C++ and OpenCV through the Android NDK, and for video processing I used FFmpeg. |
 | **Globia Technologies** · Android Intern | This is where I started my professional career, working on photo and video editing features such as compression, resizing and media processing. |
