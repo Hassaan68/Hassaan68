@@ -23,22 +23,31 @@
   ![Products](https://img.shields.io/badge/Commercial_Apps-15%2B-2563EB?style=flat-square)
   ![Location](https://img.shields.io/badge/Based_in-United_Kingdom-334155?style=flat-square)
 
+  <p>
+    <a href="#about-me">About me</a> ·
+    <a href="#open-source-projects">Open source</a> ·
+    <a href="#professional-experience">Experience</a> ·
+    <a href="#technical-skills">Technical skills</a> ·
+    <a href="#commercial-projects">Commercial projects</a> ·
+    <a href="#github-activity">GitHub activity</a>
+  </p>
+
 </div>
 
 ---
 
-## 👋 Hi, I'm Hassaan
+## About me
 
 I'm a **Senior Full Stack & AI Engineer** based in the UK. I've been working in software development for over eight years. I started out as an Android developer, spent several years building mobile apps, and gradually moved into full-stack development and AI. I also completed my MSc in Applied Artificial Intelligence and Data Analytics at the University of Bradford.
 
 These days, most of my work involves building AI agents, integrating LLMs with existing applications and developing workflows that can use tools, retrieve data and handle multi-step tasks. I work on both the frontend and backend, as well as the infrastructure needed to run these applications in production.
 
-- 🧠 I work with agentic AI, RAG, LangGraph, LangChain, LlamaIndex, tool calling, model fine-tuning and evaluation.
-- 💻 For web development, I mainly use Python, FastAPI, Django, TypeScript, React, Next.js and Node.js.
-- ☁️ I also look after deployments, CI/CD and cloud infrastructure using Docker, Kubernetes, AWS and Google Cloud.
-- 📱 I still enjoy mobile development, especially React Native, native Android and iOS, Flutter and working with C++, OpenCV, FFmpeg and BLE devices.
-- 🔬 Outside my day-to-day work, I'm interested in multimodal AI, physiological signals, on-device AI, agent reliability and AI agents that interact with physical devices.
-- 🌍 I like contributing to open source and sharing what I learn with other developers.
+- **AI engineering:** I work with agentic AI, RAG, LangGraph, LangChain, LlamaIndex, tool calling, model fine-tuning and evaluation.
+- **Full-stack development:** For web development, I mainly use Python, FastAPI, Django, TypeScript, React, Next.js and Node.js.
+- **Cloud and DevOps:** I also look after deployments, CI/CD and cloud infrastructure using Docker, Kubernetes, AWS and Google Cloud.
+- **Mobile and native development:** I still enjoy mobile development, especially React Native, native Android and iOS, Flutter and working with C++, OpenCV, FFmpeg and BLE devices.
+- **Research interests:** Outside my day-to-day work, I'm interested in multimodal AI, physiological signals, on-device AI, agent reliability and AI agents that interact with physical devices.
+- **Open source:** I like contributing to open source and sharing what I learn with other developers.
 
 One of my favourite parts of software engineering is debugging. I like figuring out why something isn't working, whether it's a memory issue in native code or an AI agent that keeps making the wrong tool call.
 
@@ -46,17 +55,7 @@ One of my favourite parts of software engineering is debugging. I like figuring 
   <img src="./assets/agent-execution.gif" alt="Animated illustration of agent retrieval, tool execution, validation and feedback" width="100%" />
 </div>
 
-## A bit about my professional experience
-
-| Where I've worked | What I worked on |
-| :--- | :--- |
-| **Intellithing** · Senior Full Stack & AI Engineer | I work on a no-code AI Canvas where users can build and run their own AI workflows. My work includes agent orchestration, graph execution, tool calling, RAG, structured outputs, APIs, frontend development, access control and Kubernetes deployments. |
-| **Prevayl** · Senior Full Stack & AI Engineer / Senior Mobile Developer | I worked on fine-tuning and evaluating LLaMA and LLaVA models, including experiments with ECG waveform images and physiological data. I used MLflow for evaluation and also worked on cloud APIs, multi-device BLE data acquisition and synchronisation in the mobile app. |
-| **Fastino Labs** · Senior Mobile Developer (contract) | I integrated on-device AI models into an Android application using native C++, Android NDK and CMake, and worked on inference performance, memory usage and binary hardening. |
-| **Whizpool** · Mobile Applications Developer | I developed commercial Android and mobile apps, including the eZy Watermark suite. For photo processing I worked with C++ and OpenCV through the Android NDK, and for video processing I used FFmpeg. |
-| **Globia Technologies** · Android Intern | This is where I started my professional career, working on photo and video editing features such as compression, resizing and media processing. |
-
-## My open-source projects
+## Open-source projects
 
 | Project | What it does |
 |---|---|
@@ -66,9 +65,21 @@ One of my favourite parts of software engineering is debugging. I like figuring 
 | [30 Days of Agentic AI](https://github.com/Hassaan68/30Days-of-agentic-ai) | A practical 30-day learning resource covering AI agents, tool calling, MCP, human-in-the-loop workflows, agent evaluation, audit trails and production reliability. |
 | [React Native & Expo Toolkit](https://github.com/Hassaan68/rn-expo-toolkit) | A developer toolkit for Google Antigravity, focused on React Native and Expo build debugging, performance profiling and security auditing. |
 
+My latest project, VisionPilot, brings together the areas I've worked in over the years: AI agents, image processing and mobile development. It uses a closed-loop process to capture an image, evaluate its quality and decide what to adjust for the next capture. The simulation and CI checks pass; real-device validation is the next step.
+
 You can find more of my work in [my other repositories](https://github.com/Hassaan68?tab=repositories).
 
-## 🛠️ Languages, frameworks & technologies
+## Professional experience
+
+| Where I've worked | What I worked on |
+| :--- | :--- |
+| **Intellithing** · Senior Full Stack & AI Engineer | I work on a no-code AI Canvas where users can build and run their own AI workflows. My work includes agent orchestration, graph execution, tool calling, RAG, structured outputs, APIs, frontend development, access control and Kubernetes deployments. |
+| **Prevayl** · Senior Full Stack & AI Engineer / Senior Mobile Developer | I worked on fine-tuning and evaluating LLaMA and LLaVA models, including experiments with ECG waveform images and physiological data. I used MLflow for evaluation and also worked on cloud APIs, multi-device BLE data acquisition and synchronisation in the mobile app. |
+| **Fastino Labs** · Senior Mobile Developer (contract) | I integrated on-device AI models into an Android application using native C++, Android NDK and CMake, and worked on inference performance, memory usage and binary hardening. |
+| **Whizpool** · Mobile Applications Developer | I developed commercial Android and mobile apps, including the eZy Watermark suite. For photo processing I worked with C++ and OpenCV through the Android NDK, and for video processing I used FFmpeg. |
+| **Globia Technologies** · Android Intern | This is where I started my professional career, working on photo and video editing features such as compression, resizing and media processing. |
+
+## Technical skills
 
 Here are some of the languages, frameworks and tools I work with. Python, TypeScript, React, Node.js, Docker, Kubernetes, AWS and Google Cloud are a big part of my current work. The rest include tools I have used in previous jobs, personal projects, university work or while learning something new.
 
@@ -76,23 +87,40 @@ Here are some of the languages, frameworks and tools I work with. Python, TypeSc
   <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,java,kotlin,swift,dart,php,go,react,nextjs,nodejs,fastapi,django,flutter,androidstudio,pytorch,opencv,docker,kubernetes,aws,gcp,postgres,mongodb,mysql&amp;perline=13&amp;theme=dark" alt="Selected programming languages and engineering tools" />
 </div>
 
-### 💻 Programming languages
+### Programming languages
 
 [![Programming languages](https://skillicons.dev/icons?i=python,ts,js,kotlin,java,c,cpp,swift,dart,php,go,matlab,r,ruby&perline=7&theme=dark)](https://skillicons.dev)
 
-### 🧠 Generative AI, LLMs & Agentic Systems
+Python · TypeScript · JavaScript · Kotlin · Java · C · C++ · Swift · Dart · PHP · Go · MATLAB · R · Ruby
 
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-7C3AED?style=flat-square)
-![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-6D28D9?style=flat-square)
-![Generative AI](https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square)
-![LLMs](https://img.shields.io/badge/LLMs-4338CA?style=flat-square)
-![Vision-Language Models](https://img.shields.io/badge/Vision--Language_Models-4338CA?style=flat-square)
+### Generative AI, LLMs & agentic systems
+
+**Agents, frameworks & tool integration**
+
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
 ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6C47FF?style=flat-square)
 ![LlamaIndex Workflows](https://img.shields.io/badge/LlamaIndex_Workflows-6C47FF?style=flat-square)
 ![CrewAI](https://img.shields.io/badge/CrewAI-D34C41?style=flat-square)
 ![AutoGen](https://img.shields.io/badge/AutoGen-2563EB?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-7C3AED?style=flat-square)
+![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-6D28D9?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-334155?style=flat-square)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-334155?style=flat-square)
+![Physical AI](https://img.shields.io/badge/Physical_AI-0F766E?style=flat-square)
+
+**Models & providers**
+
+![Generative AI](https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-4338CA?style=flat-square)
+![Vision-Language Models](https://img.shields.io/badge/Vision--Language_Models-4338CA?style=flat-square)
+![OpenAI APIs](https://img.shields.io/badge/OpenAI_APIs-412991?style=flat-square&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![LLaMA](https://img.shields.io/badge/LLaMA-0467DF?style=flat-square&logo=meta&logoColor=white)
+![LLaVA](https://img.shields.io/badge/LLaVA-2563EB?style=flat-square)
+
+**Retrieval, control & reliability**
+
 ![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat-square)
 ![Vector Search](https://img.shields.io/badge/Vector_Search-0F766E?style=flat-square)
 ![Semantic Routing](https://img.shields.io/badge/Semantic_Routing-0F766E?style=flat-square)
@@ -103,12 +131,8 @@ Here are some of the languages, frameworks and tools I work with. Python, TypeSc
 ![Agent Evaluation](https://img.shields.io/badge/Agent_Evaluation-7C3AED?style=flat-square)
 ![Agent Guardrails](https://img.shields.io/badge/Agent_Guardrails-0F766E?style=flat-square)
 ![Human-in-the-Loop](https://img.shields.io/badge/Human--in--the--Loop-0F766E?style=flat-square)
-![OpenAI APIs](https://img.shields.io/badge/OpenAI_APIs-412991?style=flat-square&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![LLaMA](https://img.shields.io/badge/LLaMA-0467DF?style=flat-square&logo=meta&logoColor=white)
-![LLaVA](https://img.shields.io/badge/LLaVA-2563EB?style=flat-square)
 
-### 🤖 Machine Learning, Deep Learning & Data Science
+### Machine learning, deep learning & data science
 
 ![AI and data tools](https://skillicons.dev/icons?i=python,pytorch,opencv,matlab,r&theme=dark&perline=5)
 
@@ -131,7 +155,7 @@ Here are some of the languages, frameworks and tools I work with. Python, TypeSc
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-### ☁️ Cloud, MLOps & DevOps
+### Cloud, MLOps & DevOps
 
 ![Cloud and infrastructure icons](https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,githubactions,linux&theme=dark&perline=7)
 
@@ -151,7 +175,7 @@ Here are some of the languages, frameworks and tools I work with. Python, TypeSc
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827)
 ![Infrastructure as Code](https://img.shields.io/badge/Infrastructure_as_Code-334155?style=flat-square)
 
-### ⚙️ Backend Engineering & APIs
+### Backend engineering & APIs
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
@@ -171,7 +195,7 @@ Here are some of the languages, frameworks and tools I work with. Python, TypeSc
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
 
-### 🎨 Frontend & Web Applications
+### Frontend & web applications
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
@@ -187,7 +211,7 @@ Here are some of the languages, frameworks and tools I work with. Python, TypeSc
 ![Styled Components](https://img.shields.io/badge/Styled_Components-DB7093?style=flat-square&logo=styledcomponents&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
-### 📱 Mobile, Native & Edge AI
+### Mobile, native development & edge AI
 
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=111827)
@@ -199,6 +223,7 @@ Here are some of the languages, frameworks and tools I work with. Python, TypeSc
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Android SDK](https://img.shields.io/badge/Android_SDK-3DDC84?style=flat-square&logo=android&logoColor=111827)
+![CameraX](https://img.shields.io/badge/CameraX-3DDC84?style=flat-square&logo=android&logoColor=111827)
 ![Android NDK](https://img.shields.io/badge/Android_NDK-3DDC84?style=flat-square&logo=android&logoColor=111827)
 ![JNI](https://img.shields.io/badge/JNI-475569?style=flat-square)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
@@ -213,7 +238,7 @@ Here are some of the languages, frameworks and tools I work with. Python, TypeSc
 ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white)
 ![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)
 
-### 🗄️ Databases, Data & Application Security
+### Databases, data & application security
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -225,7 +250,7 @@ Here are some of the languages, frameworks and tools I work with. Python, TypeSc
 ![Schema Validation](https://img.shields.io/badge/Schema_Validation-475569?style=flat-square)
 ![Binary Hardening](https://img.shields.io/badge/Binary_Hardening-475569?style=flat-square)
 
-### 🧪 Testing, Engineering Quality & Developer Tools
+### Testing, engineering quality & developer tools
 
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
@@ -246,7 +271,7 @@ Here are some of the languages, frameworks and tools I work with. Python, TypeSc
 ![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square)
 ![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=flat-square&logo=google&logoColor=white)
 
-### 🌱 Additional Languages & Platform Familiarity
+### Additional languages & platform familiarity
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square)
@@ -254,7 +279,7 @@ Here are some of the languages, frameworks and tools I work with. Python, TypeSc
 
 ---
 
-## 📲 Some of my favourite commercial projects
+## Commercial projects
 
 Here are a few commercial products I have worked on with my teams over the years. Some of these go back to my Android development days.
 
@@ -270,13 +295,13 @@ Here are a few commercial products I have worked on with my teams over the years
 | **ActiiTalk** | [Google Play](https://play.google.com/store/apps/details?id=com.actiitalk.app&hl=en) |
 | **Clean Green Pakistan** | [Google Play](https://play.google.com/store/apps/details?id=io.cleangreenpakistan.start) |
 
-## 🎓 Education & research
+## Education & research
 
 - **MSc Applied Artificial Intelligence and Data Analytics** — University of Bradford, UK (2021–2022). Applied AI research, machine learning, statistical evaluation and a proof-of-concept mobile healthcare chatbot for HIV/AIDS support.
 - **BS Computer Science (Specialisation in Software Engineering)** — Federal Urdu University (2013–2017), CGPA 3.91/4.00. Final-year project: Android-based fingerprint identification and management system with SecuGen hardware integration and .NET web services.
 - **Things I’m exploring in my own time:** Numerical optimisation with MATLAB, agent reliability, reproducible AI evaluation and AI systems that interact with physical devices.
 
-## 📊 GitHub activity
+## GitHub activity
 
 <div align="center">
   <a href="https://github.com/Hassaan68"><img src="https://github-readme-stats.vercel.app/api?username=Hassaan68&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github" height="165" alt="GitHub statistics" /></a>
@@ -290,7 +315,7 @@ Here are a few commercial products I have worked on with my teams over the years
 
 The charts here only tell part of the story, as they don't capture all of my commercial work in private repositories.
 
-## 🤝 Let's connect
+## Let's connect
 
 If you're working on something interesting in AI, full-stack development or open source, feel free to get in touch. I'm always happy to talk about technical problems, exchange ideas or learn from other developers. You can also find my articles on Hashnode.
 
