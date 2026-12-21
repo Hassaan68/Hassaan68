@@ -16,7 +16,7 @@
     <a href="mailto:hassaanmuhammad526@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
     <a href="https://stackoverflow.com/users/9624615/muhammad-hassaan"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=flat-square&amp;logo=stackoverflow&amp;logoColor=white" alt="Stack Overflow" /></a>
     <a href="https://hassaan.hashnode.dev"><img src="https://img.shields.io/badge/Technical_Blog-2962FF?style=flat-square&amp;logo=hashnode&amp;logoColor=white" alt="Technical blog" /></a>
-    <a href="https://gb.bold.pro/my/muhammad-hassaan-240122171340"><img src="https://img.shields.io/badge/Portfolio-475569?style=flat-square" alt="Portfolio" /></a>
+    <a href="https://hassaan68.github.io"><img src="https://img.shields.io/badge/Portfolio-475569?style=flat-square" alt="Portfolio" /></a>
   </p>
 
   ![Experience](https://img.shields.io/badge/Commercial_Experience-8%2B_Years-0F766E?style=flat-square)
@@ -373,7 +373,7 @@ If you're working on something interesting in AI, full-stack development or open
   <a href="https://www.linkedin.com/in/muhammad-hassaan-a79527154/">LinkedIn</a> ·
   <a href="https://stackoverflow.com/users/9624615/muhammad-hassaan">Stack Overflow</a> ·
   <a href="https://hassaan.hashnode.dev">Blog</a> ·
-  <a href="https://gb.bold.pro/my/muhammad-hassaan-240122171340">Portfolio</a> ·
+  <a href="https://hassaan68.github.io">Portfolio</a> ·
   <a href="mailto:hassaanmuhammad526@gmail.com">Email</a>
   <br /><br />
   <strong>Thanks for visiting my profile! 👋</strong>
